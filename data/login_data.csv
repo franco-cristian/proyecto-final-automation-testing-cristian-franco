@@ -1,0 +1,7 @@
+username,password,expected,message,description
+standard_user,secret_sauce,success,,Usuario estándar válido
+performance_glitch_user,secret_sauce,success,,Usuario con latencia simulada
+locked_out_user,secret_sauce,error,"Sorry, this user has been locked out.",Usuario bloqueado
+invalid_user,wrong_pass,error,Username and password do not match,Credenciales inválidas
+standard_user,,error,Password is required,Contraseña vacía
+,secret_sauce,error,Username is required,Usuario vacío
