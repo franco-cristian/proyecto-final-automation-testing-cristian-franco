@@ -1,0 +1,27 @@
+{
+  "valid": {
+    "first_name": "Cristian",
+    "last_name": "Franco",
+    "postal_code": "1842"
+  },
+  "invalid": [
+    {
+      "first_name": "",
+      "last_name": "Franco",
+      "postal_code": "1842",
+      "message": "First Name is required"
+    },
+    {
+      "first_name": "Cristian",
+      "last_name": "",
+      "postal_code": "1842",
+      "message": "Last Name is required"
+    },
+    {
+      "first_name": "Cristian",
+      "last_name": "Franco",
+      "postal_code": "",
+      "message": "Postal Code is required"
+    }
+  ]
+}
