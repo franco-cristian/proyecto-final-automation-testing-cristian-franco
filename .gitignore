@@ -1,0 +1,23 @@
+# Entornos virtuales (Conda y venv)
+.venv/
+venv/
+env/
+ENV/
+test_env/
+
+# Cache de Python y Pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Reportes, capturas y logs generados en ejecución
+reports/*.html
+reports/screenshots/*.png
+logs/*.log
+
+# Variables de entorno y editores
+.env
+.vscode/
+.idea/
+*.swp
